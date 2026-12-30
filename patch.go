@@ -89,6 +89,9 @@ func patchELF(filename string, bytes []byte) error {
 	if exeName == hoi4bin {
 		return patchELFHoi4(bytes)
 	}
+	if exeName == eu4bin {
+		return patchELFEu4(bytes)
+	}
 
 	return modifyBytes(filename, bytes, replacementMapELF)
 }

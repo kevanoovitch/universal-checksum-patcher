@@ -11,7 +11,12 @@ func backupFile(original string) error {
 	if err != nil {
 		return fmt.Errorf("failed to read file: %w", err)
 	}
-	backup, err := os.Create(fmt.Sprintf("%s.backup", original))
+	info, err := os.Stat(original)
+	if err != nil {
+		return fmt.Errorf("failed to stat file: %w", err)
+	}
+	// keep the executable bit so restoring the backup just works
+	backup, err := os.OpenFile(original+".backup", os.O_WRONLY|os.O_CREATE|os.O_TRUNC, info.Mode().Perm())
 	if err != nil {
 		return fmt.Errorf("failed to create backup file: %w", err)
 	}

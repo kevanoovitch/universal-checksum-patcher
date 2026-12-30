@@ -13,7 +13,7 @@ Patcher modifying only currently existing game executable, if Paradox release ne
 2. Unzip it in game directory (right click on game on steam > Manage > Browse local files). `universal-checksum-patcher.exe` should be next to your `eu4.exe` or `hoi4.exe`
 3. Run `universal-checksum-patcher.exe`
 
-# Linux usage (native HOI4)
+# Linux usage (native HOI4, experimental EU4)
 
 Recommended: download prebuilt binary from Releases:
 - `universal-checksum-patcher-linux-amd64`
@@ -51,6 +51,6 @@ and writes a backup next to the executable as `hoi4.backup`.
 # Supported games and platforms
 |                       | Windows                | Linux(native) | MacOS  |
 |-----------------------|------------------------|---------------|--------|
-| Europa Universalis IV | Yes :heavy_check_mark: | No :x:        | No :x: |
+| Europa Universalis IV | Yes :heavy_check_mark: | Yes ✔️ Tested on v1.37.5.0  | No :x: |
 | Europa Universalis V  | Yes :heavy_check_mark: | No :x:        | No :x: |
 | Hearts of Iron IV     | Yes :heavy_check_mark: | Yes :heavy_check_mark: | No :x: |
